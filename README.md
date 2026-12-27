@@ -17,7 +17,7 @@ Sou estudante de desenvolvimento web, focado em construir projetos práticos e c
 ### 📊 Estatísticas do GitHub
 <div>
   <a href="https://github.com/Rogerio-Jr7">
-    <img height="160em" src="https://vercel.app"/>
+    <img height="160em" src="github-readme-stats.vercel.app/>
     <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rogerio-Jr7&layout=compact&langs_count=6&theme=tokyonight"/>
   </a>
 </div>
