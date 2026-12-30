@@ -8,7 +8,7 @@ Sou estudante de Desenvolvimento Web, focado em construir aplicações práticas
 - **Inglês Técnico:** Em constante evolução para leitura de documentações.
 
 ### 💻 Projeto em Destaque
-- **[Página de Links (Link-in-bio)](https://github.io):** Página responsiva com alternância de tema (Modo Claro/Escuro) e persistência de dados no navegador via `localStorage`.
+- **[Página de Links (Link-in-bio)](https://rogerio-jr7.github.io/Meu-primeiro-Site/):** Página responsiva com alternância de tema (Modo Claro/Escuro) e persistência de dados no navegador via `localStorage`.
 
 ### 🛠 Tecnologias e Ferramentas
 <p>
