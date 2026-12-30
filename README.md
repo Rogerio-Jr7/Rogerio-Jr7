@@ -17,7 +17,6 @@ Sou estudante de Desenvolvimento Web, focado em construir aplicações práticas
 ![Git](https://shields.io)
 ![GitHub](https://shields.io)
 
-
 ### 📊 Estatísticas do GitHub
 <div>
   <a href="https://github.com/Rogerio-Jr7">
