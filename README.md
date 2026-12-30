@@ -12,17 +12,14 @@ Sou estudante de Desenvolvimento Web, focado em construir aplicações práticas
 
 ### 🛠 Tecnologias e Ferramentas
 <p>
-  <img src="https://shields.io" alt="HTML5" />
-  <img src="https://shields.io" alt="CSS3" />
-  <img src="https://shields.io" alt="JavaScript" />
-  <img src="https://shields.io" alt="Git" />
-  <img src="https://shields.io" alt="GitHub" />
+  <img src="img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </p>
 
 ### 📊 Estatísticas do GitHub
-<p>
-  <img src="https://vercel.app" alt="Estatísticas do GitHub de Rogério" />
-</p>
 
 ### 📫 Como falar comigo
 <div> 
