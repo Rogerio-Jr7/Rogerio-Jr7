@@ -11,21 +11,18 @@ Sou estudante de Desenvolvimento Web, focado em construir aplicações práticas
 - **[Página de Links (Link-in-bio)](https://github.io):** Página responsiva com alternância de tema (Modo Claro/Escuro) e persistência de dados no navegador via `localStorage`.
 
 ### 🛠 Tecnologias e Ferramentas
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
-![JavaScript](https://shields.io)
-![Git](https://shields.io)
-![GitHub](https://shields.io)
+<p>
+  <img src="https://shields.io" alt="HTML5" />
+  <img src="https://shields.io" alt="CSS3" />
+  <img src="https://shields.io" alt="JavaScript" />
+  <img src="https://shields.io" alt="Git" />
+  <img src="https://shields.io" alt="GitHub" />
+</p>
 
 ### 📊 Estatísticas do GitHub
-<div>
-  <a href="https://github.com/Rogerio-Jr7">
-    <img height="160em" src="github-readme-stats.vercel.app/>
-    <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rogerio-Jr7&layout=compact&langs_count=6&theme=tokyonight"/>
-  </a>
-</div>
-
-<br>
+<p>
+  <img src="https://vercel.app" alt="Estatísticas do GitHub de Rogério" />
+</p>
 
 ### 📫 Como falar comigo
 <div> 
