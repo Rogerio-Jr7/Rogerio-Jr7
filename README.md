@@ -1,18 +1,22 @@
 ## Olá! Eu sou o Rogério (Rogerio-Jr7) 👋
 
-Sou estudante de desenvolvimento web, focado em construir projetos práticos e consolidar minha base em programação.
+Sou estudante de Desenvolvimento Web, focado em construir aplicações práticas com HTML5, CSS3 e JavaScript.
 
-### 🚀 O que estou estudando no momento
-- **Desenvolvimento Web (HTML5 e CSS3):** Praticando estruturação e estilização de páginas pela plataforma **Coddy**.
-- **JavaScript:** Concluí o módulo básico e estou avançando no módulo intermediário/avançado pelo **IFMG**.
+### 🎓 Formação & Estudos
+- **JavaScript (Básico e Avançado) — IFMG:** Formação concluída (Arrays, Objetos, Funções, Programação Assíncrona, Promises, Async/Await, Fetch API e Manipulação do DOM).
+- **HTML5 e CSS3:** Prática contínua de estruturação semântica, layouts responsivos e estilização moderna pela plataforma **Coddy**.
 - **Inglês Técnico:** Em constante evolução para leitura de documentações.
 
-### 🛠️ Tecnologias e Ferramentas
-<div style="display: inline_block"><br>
-  <img align="center" alt="HTML" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="CSS" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Js" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-</div>
+### 💻 Projeto em Destaque
+- **[Página de Links (Link-in-bio)](https://github.io):** Página responsiva com alternância de tema (Modo Claro/Escuro) e persistência de dados no navegador via `localStorage`.
+
+### 🛠 Tecnologias e Ferramentas
+![HTML5](https://shields.io)
+![CSS3](https://shields.io)
+![JavaScript](https://shields.io)
+![Git](https://shields.io)
+![GitHub](https://shields.io)
+
 
 ### 📊 Estatísticas do GitHub
 <div>
